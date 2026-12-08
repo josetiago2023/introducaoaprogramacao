@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="q1()">Questão 01</button>
+    <button></button>
+
+    <script>
+        function q1(){
+            let cidades = [];
+           
+            for(let i = 0; i < 10; i++){
+                cidades[i] = prompt("Digite o nome da cidade: ");
+                
+            } 
+            alert("a primeira cidade digitada foi: " + cidades[0] + "\n" + " A última cidade digitada foi:  " + cidades[9]);
+            let nomeantigo = prompt("Digite o nome que deseja substituir: ")
+            let nomenovo  = prompt("Digite o nome que vai ser substituído: ");
+
+            for(let i = 0; i < 10; i++){
+                 if(cidades[i] == nomeantigo){
+                    cidades[i] = nomenovo;
+                  
+
+            }
+           
+                 
+            }
+            
+        for(let i = 0; i < 10; i++){
+            alert("Cidade " + (i+1) + ": " + cidades[i]);
+            
+        }
+        }
+    </script>
+</body>
+</html>
